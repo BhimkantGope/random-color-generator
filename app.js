@@ -5,9 +5,11 @@ btn.addEventListener("click", function() {
 
   let h3 = document.querySelector("h3");
   h3.innerText = randomColor;
+  h3.style.color = randomColor;
 
   let box = document.querySelector("div");
   box.style.backgroundColor = randomColor;
+  box.style.color = "white";
 });
 
 function getRandomColor() {

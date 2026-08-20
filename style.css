@@ -1,9 +1,22 @@
 body {
   text-align: center;
+  font-family: jost;
 }
+
+button {
+  color: white;
+  background: linear-gradient(135deg, #ffc0cb, #ea2907);
+  padding: 0.5rem 1.5rem;
+  border-radius: 50px;
+  border: none;
+  outline: none;
+  font-weight: bold;
+}
+
 div {
+  width: 50%;
   height: 100px;
-  width: 500px;
   border: 1px solid black;
-  margin: auto;
+  margin: 1rem auto;
+  border-radius: 1rem;
 }
