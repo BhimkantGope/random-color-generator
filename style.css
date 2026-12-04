@@ -13,7 +13,7 @@ button {
   font-weight: bold;
 }
 
-div {
+.color-box {
   width: 50%;
   height: 100px;
   border: 1px solid black;
