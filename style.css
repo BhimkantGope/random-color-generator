@@ -1,8 +1,6 @@
 body {
   text-align: center;
   font-family: jost;
-  outline: none;
-  border: none
 }
 
 button {
@@ -10,7 +8,9 @@ button {
   background: linear-gradient(135deg, #ffc0cb, #ea2907);
   padding: 0.5rem 1.5rem;
   border-radius: 50px;
-  /* font-weight: bold; */
+  font-weight: bold;
+  outline: none;
+  border: none
 }
 
 .color-box {
